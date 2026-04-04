@@ -1,1 +1,1 @@
-FROM codercom/code-server:latest
+FROM finab/bark-server:latest
