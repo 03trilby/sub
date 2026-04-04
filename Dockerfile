@@ -1,1 +1,1 @@
-FROM xream/sub-store:latest
+FROM finab/bark-server:latest
