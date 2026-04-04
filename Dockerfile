@@ -1,1 +1,1 @@
-FROM ghostfolio/ghostfolio:latest
+FROM postgres:15-alpine
