@@ -1,1 +1,1 @@
-FROM ghostfolio/ghostfolio:latest
+FROM codercom/code-server:latest
