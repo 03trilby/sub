@@ -1,1 +1,1 @@
-FROM postgres:15-alpine
+FROM redis:alpine
