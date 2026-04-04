@@ -1,1 +1,1 @@
-FROM finab/bark-server:latest
+FROM ghostfolio/ghostfolio:latest
