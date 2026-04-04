@@ -1,1 +1,1 @@
-FROM redis:alpine
+FROM myservers/my_servers:latest
