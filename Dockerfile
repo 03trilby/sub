@@ -1,1 +1,1 @@
-FROM myservers/my_servers:latest
+FROM xream/sub-store:latest
